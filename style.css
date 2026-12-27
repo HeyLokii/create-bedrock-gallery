@@ -76,8 +76,7 @@ figure { margin: 0; }
 #photo.swap { animation: fade .22s; }
 figcaption {
   display: flex;
-  justify-content: space-between;
-  gap: 20px;
+  justify-content: center;
   padding-top: 12px;
   font-size: 15px;
 }

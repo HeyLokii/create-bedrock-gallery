@@ -30,7 +30,6 @@ function show(i) {
     photo.classList.remove("swap");
     void photo.offsetWidth; // restart the fade
     photo.classList.add("swap");
-    $("caption").textContent = IMAGES[target].title;
     $("count").textContent = `${target + 1} / ${IMAGES.length}`;
     // Preload neighbours
     for (const step of [1, -1]) new Image().src = src((target + step + IMAGES.length) % IMAGES.length);
