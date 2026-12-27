@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Create Bedrock — Gallery</title>
+<meta name="description" content="Screenshots of the Create Bedrock addon.">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0f1012">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <img src="assets/logo.webp" width="136" height="136" alt="">
+  <h1>Create Bedrock</h1>
+</header>
+
+<main id="gallery" aria-label="Screenshots"></main>
+<noscript>Please enable JavaScript to view the gallery.</noscript>
+
+<dialog id="viewer" aria-label="Image viewer">
+  <figure>
+    <img id="photo" alt="">
+    <figcaption><span id="caption" aria-live="polite"></span><span id="count"></span></figcaption>
+  </figure>
+  <button class="ctl close" type="button" aria-label="Close"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  <button class="ctl prev" type="button" aria-label="Previous image"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+  <button class="ctl next" type="button" aria-label="Next image"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+</dialog>
+
+<script src="images.js"></script>
+<script src="gallery.js"></script>
+</body>
+</html>
