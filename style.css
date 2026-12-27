@@ -60,6 +60,7 @@ dialog {
   margin: 0;
   padding: 0;
   border: 0;
+  overflow: hidden;
   background: #0a0b0cf5;
   color: var(--ink);
   touch-action: pan-y pinch-zoom;
@@ -72,7 +73,13 @@ figure { margin: 0; }
   width: min(100vw - 176px, (100dvh - 120px) * var(--ratio, 1.95), 1500px);
   height: auto;
   border-radius: 6px;
+  cursor: zoom-in;
+  user-select: none;
+  transition: transform .25s cubic-bezier(.2, .7, .2, 1);
 }
+.zoomed #photo { cursor: grab; touch-action: none; }
+.zoomed #photo.dragging { cursor: grabbing; transition: none; }
+.zoomed .plus { display: none; }
 #photo.swap { animation: fade .22s; }
 figcaption {
   display: flex;
@@ -101,6 +108,7 @@ figcaption {
 .prev { left: 20px; }
 .next { right: 20px; }
 .close { top: 16px; right: 20px; }
+.zoom { top: 16px; right: 80px; }
 
 @keyframes fade { from { opacity: 0; } }
 
